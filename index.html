@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Yash Rathod's personal portfolio. 21-year-old MBA student with a BBA and Science background. Hardworking, quick learner specializing in management and systems thinking.">
+  <title>Yash Rathod | MBA Candidate & Systems Thinker</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Background Glows -->
+  <div class="glow-orb orb-1"></div>
+  <div class="glow-orb orb-2"></div>
+  <div class="glow-orb orb-3"></div>
+
+  <!-- Mobile Nav Trigger -->
+  <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle Navigation Menu">
+    <span class="bar"></span>
+    <span class="bar"></span>
+    <span class="bar"></span>
+  </button>
+
+  <div class="app-container">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="brand-logo">
+          <span class="logo-circle">YR</span>
+          <span class="brand-name">Yash Rathod</span>
+          <span class="brand-sub">MBA Candidate</span>
+        </div>
+      </div>
+
+      <!-- Interactive Vibe Accent Selector -->
+      <div class="vibe-widget">
+        <span class="vibe-label">Select Your Vibe</span>
+        <div class="vibe-buttons">
+          <button class="vibe-btn active" data-vibe="emerald" title="Emerald (Default)" style="--color-vibe: #10b981;"></button>
+          <button class="vibe-btn" data-vibe="sapphire" title="Sapphire" style="--color-vibe: #06b6d4;"></button>
+          <button class="vibe-btn" data-vibe="amethyst" title="Amethyst" style="--color-vibe: #8b5cf6;"></button>
+          <button class="vibe-btn" data-vibe="ruby" title="Ruby" style="--color-vibe: #ef4444;"></button>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <ul>
+          <li><a href="#welcome" class="nav-link active" id="nav-welcome">Welcome</a></li>
+          <li><a href="#about" class="nav-link" id="nav-about">About Me</a></li>
+          <li><a href="#journey" class="nav-link" id="nav-journey">Academic Journey</a></li>
+          <li><a href="#skills" class="nav-link" id="nav-skills">Skills & Focus</a></li>
+          <li><a href="#hobbies" class="nav-link" id="nav-hobbies">Hobbies & Interests</a></li>
+          <li><a href="#contact" class="nav-link" id="nav-contact">Get In Touch</a></li>
+        </ul>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="social-links">
+          <a href="https://github.com/yash-rathod" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GH</a>
+          <a href="#" onclick="return false;" aria-label="LinkedIn">LN</a>
+          <a href="#" onclick="return false;" aria-label="Instagram">IG</a>
+        </div>
+        <p>© 2026 Yash Rathod</p>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      
+      <!-- Welcome/Hero Section -->
+      <section id="welcome" class="content-section hero-section">
+        <div class="badge-container">
+          <span class="badge badge-accent">21-Year-Old Fresher · MBA Candidate</span>
+        </div>
+        <h1 class="hero-title">
+          Hi, I'm Yash Rathod.<br>
+          <span class="gradient-text">Navigating Business,<br>Systems & Strategy.</span>
+        </h1>
+        <p class="hero-subtitle">
+          A hardworking student, quick learner, and MBA freshman with a management background. Passionate about solving organizational puzzles and helping teams thrive.
+        </p>
+        <div class="hero-actions">
+          <a href="#about" class="btn btn-primary">Discover My Story <span class="arrow">→</span></a>
+          <a href="#contact" class="btn btn-secondary">Let's Connect</a>
+        </div>
+        <div class="scroll-prompt">
+          <span class="mouse-icon"><span class="mouse-wheel"></span></span>
+          <span class="scroll-text">Scroll to explore</span>
+        </div>
+      </section>
+
+      <!-- About Me Section -->
+      <section id="about" class="content-section about-section">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-subtitle">A quick introduction to who I am, my values, and my outlook.</p>
+        
+        <div class="about-grid">
+          <!-- Glass Bio Narrative Card -->
+          <div class="bio-narrative-card">
+            <h3>Who is Yash?</h3>
+            <p>
+              Hello! I am a 21-year-old fresher coming from a management background, currently pursuing my MBA. I define myself as a hardworking student, a quick learner, and someone who naturally likes to help people around me whenever I get the chance.
+            </p>
+            <p>
+              Entering the postgraduate landscape, I am incredibly excited for what the future holds. I look forward to combining systems thinking with executive leadership, learning how to streamline workflows, optimize business structures, and build high-functioning teams.
+            </p>
+            <blockquote class="quote-card">
+              "Excited for what the future holds, ready to learn, and prepared to add value wherever I go."
+            </blockquote>
+          </div>
+
+          <!-- Quick Stats Sidebar Card -->
+          <div class="bio-stats-card">
+            <div class="profile-avatar-mock">
+              <img src="avatar.png" alt="Yash Rathod" class="profile-avatar-img">
+            </div>
+            <div class="stats-list">
+              <div class="stat-item">
+                <span class="stat-label">Current Role</span>
+                <span class="stat-value text-accent">MBA Candidate</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-label">Age</span>
+                <span class="stat-value">21 Years Old</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-label">Experience</span>
+                <span class="stat-value">Fresher (New Horizons)</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-label">Core Interest</span>
+                <span class="stat-value">Systems & Management</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Academic Journey (Background) Section -->
+      <section id="journey" class="content-section journey-section">
+        <h2 class="section-title">Academic Journey</h2>
+        <p class="section-subtitle">My education background and how it has shaped my perspective so far. Click each node to see more details.</p>
+
+        <div class="timeline-container">
+          <!-- Interactive Timeline Tabs -->
+          <div class="timeline-line"></div>
+          
+          <div class="timeline-nodes">
+            <button class="timeline-node-btn active" data-node="highschool" id="node-highschool">
+              <span class="node-dot"></span>
+              <span class="node-year">Schooling</span>
+              <span class="node-name">High School</span>
+            </button>
+            <button class="timeline-node-btn" data-node="undergrad" id="node-undergrad">
+              <span class="node-dot"></span>
+              <span class="node-year">Undergrad</span>
+              <span class="node-name">BBA Degree</span>
+            </button>
+            <button class="timeline-node-btn" data-node="postgrad" id="node-postgrad">
+              <span class="node-dot"></span>
+              <span class="node-year">Postgrad</span>
+              <span class="node-name">MBA Program</span>
+            </button>
+          </div>
+
+          <!-- Detail Card Display -->
+          <div class="timeline-detail-card" id="timelineDetailCard">
+            <div class="detail-header">
+              <span class="detail-badge" id="detailBadge">High School Foundation</span>
+              <h3 class="detail-title" id="detailTitle">Science Stream</h3>
+            </div>
+            <div class="detail-body" id="detailBody">
+              <p>
+                My early education was rooted in the <strong>Science Stream</strong>. Studying sciences trained my brain in structured analytical thinking, logical reasoning, and systemic problem-solving. It gave me a deep appreciation for research, experimental methodology, and technical layouts.
+              </p>
+              <p>
+                Although my path transitioned into management, the math and analytical framework developed during high school continues to help me break down complex operational systems.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills & Growth Section -->
+      <section id="skills" class="content-section skills-section">
+        <h2 class="section-title">Skills & Focus Areas</h2>
+        <p class="section-subtitle">As a quick learner and a freshman, I am constantly expanding my competencies. Here is what I focus on:</p>
+
+        <div class="skills-grid">
+          <!-- Time Management & Focus Card -->
+          <div class="skill-card main-skill">
+            <div class="skill-card-badge">Current Growth Focus</div>
+            <h3>Time Management Skills</h3>
+            <p>
+              As a busy MBA student balancing classes, assignments, and case studies, time management is my highest priority. I am actively working on optimizing my scheduling, utilizing time-boxing strategies, and learning how to prioritize critical business tasks effectively.
+            </p>
+            <div class="skill-bar-wrapper">
+              <span class="bar-label">Productivity Workflows</span>
+              <div class="bar-container">
+                <div class="bar-fill" style="width: 85%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Secondary Skills list -->
+          <div class="skills-subset-wrapper">
+            <div class="skill-card">
+              <h3>Management Foundations</h3>
+              <p>Armed with a BBA degree, I hold a strong grasp of marketing, organizational behavior, business strategy, and human resource structures.</p>
+              <div class="bar-container mini"><div class="bar-fill" style="width: 90%;"></div></div>
+            </div>
+
+            <div class="skill-card">
+              <h3>Systems & Analytical Thinking</h3>
+              <p>Thanks to my Science high school background, I look at organizations as systems of interconnected workflows. I enjoy mapping processes and optimizing them.</p>
+              <div class="bar-container mini"><div class="bar-fill" style="width: 80%;"></div></div>
+            </div>
+
+            <div class="skill-card">
+              <h3>Collaborative Leadership</h3>
+              <p>I like to help people and communicate ideas clearly. I work well in cross-functional teams, driving consensus and keeping group projects on schedule.</p>
+              <div class="bar-container mini"><div class="bar-fill" style="width: 95%;"></div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Hobbies & Interests Section -->
+      <section id="hobbies" class="content-section hobbies-section">
+        <h2 class="section-title">Hobbies & Interests</h2>
+        <p class="section-subtitle">What I enjoy doing outside of lecture halls and study groups to keep a healthy work-life balance.</p>
+
+        <div class="hobbies-grid">
+          <!-- Pickleball Card -->
+          <div class="hobby-card">
+            <div class="hobby-icon-circle">🏓</div>
+            <h3>Pickleball</h3>
+            <p>
+              A fast-growing, highly energetic sport that tests reflexes and hand-eye coordination. I love playing pickleball for its competitive strategy, quick court movement, and social networking opportunities.
+            </p>
+          </div>
+
+          <!-- Reading Card -->
+          <div class="hobby-card">
+            <div class="hobby-icon-circle">📚</div>
+            <h3>Reading</h3>
+            <p>
+              Reading is my window to new concepts and stories. Whether it is self-improvement books, business cases, biography stories, or gripping fiction, I enjoy diving deep into chapters that expand my worldview.
+            </p>
+          </div>
+
+          <!-- Watching Movies Card -->
+          <div class="hobby-card">
+            <div class="hobby-icon-circle">🎬</div>
+            <h3>Watching Movies</h3>
+            <p>
+              I appreciate high-quality visual storytelling. Watching films allows me to study different narratives, screenplays, and visual pacing, offering a relaxing escape while inspiring creative ideas.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="content-section contact-section">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-subtitle">Have a project in mind, want to discuss systems, or talk about Pickleball? Drop me a message below!</p>
+
+        <div class="contact-card">
+          <form id="portfolioContactForm" onsubmit="return false;">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name">Your Name</label>
+                <input type="text" id="contact-name" placeholder="John Doe" required>
+              </div>
+              <div class="form-group">
+                <label for="contact-email">Your Email</label>
+                <input type="email" id="contact-email" placeholder="john@example.com" required>
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <label for="contact-subject">Subject</label>
+              <input type="text" id="contact-subject" placeholder="Collaboration / Hello" required>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" rows="5" placeholder="Write your message here..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary w-full" id="submitFormBtn">Send Message</button>
+          </form>
+
+          <!-- Contact Success Screen (hidden by default) -->
+          <div class="contact-success-card" id="contactSuccessCard" style="display: none;">
+            <div class="success-icon-circle">✓</div>
+            <h3>Message Sent!</h3>
+            <p>Thank you for reaching out, <span id="successVisitorName">visitor</span>. I'll get back to you within 24 hours!</p>
+            <button class="btn btn-secondary" id="resetFormBtn">Send Another Message</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bottom Branding / Footer -->
+      <footer class="footer-brand">
+        <div class="footer-logo">YR</div>
+        <div class="footer-title">Yash Rathod — MBA Portfolio</div>
+        <p class="footer-desc">Systems thinking. Strategic execution. Continuous growth.</p>
+        <div class="footer-links">
+          <a href="https://github.com/yash-rathod" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="#" onclick="return false;">LinkedIn</a>
+          <a href="#" onclick="return false;">Instagram</a>
+        </div>
+      </footer>
+
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
